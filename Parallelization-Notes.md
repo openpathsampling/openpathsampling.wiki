@@ -20,7 +20,7 @@ In regular TIS (without replica exchange), the interfaces are completely indepen
 
 *???*
 
-This is hard to load-balance. Different ensembles have different distributions of path lengths. Although they have well-defined average path lengths, the actual lengths can vary widely. The best approach I (DWHS) have thought of is to have each trajectory run in a separate job, and use the filesystem to communicate that we're still waiting on other jobs. The code to do this (OneWrapper) was an ugly hack of Python and bash, and is about 3/4 tested. OneWrapper was designed under the assumption that you have a high-demand, high-availability cluster: so if you free a node, others will use it, and you don't have to wait too long for a node to be free.
+This is hard to load-balance. Different ensembles have different distributions of path lengths. Although they have well-defined average path lengths, the actual lengths can vary widely. The best approach I (DWHS) have thought of is to have each trajectory run in a separate job, and use the filesystem to communicate that we're still waiting on other jobs. The code to do this ([OneWrapper](https://github.com/dwhswenson/OneWrapper)) was an ugly hack of Python and bash, and is about 3/4 tested. OneWrapper was designed under the assumption that you have a high-demand, high-availability cluster: so if you free a node, others will use it, and you don't have to wait too long for a node to be free.
 
 ## Single Replica Transition Interface Sampling (SRTIS)
 
