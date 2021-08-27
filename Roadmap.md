@@ -6,7 +6,7 @@ This is the roadmap of target functionality for OPS 2.0 and beyond. Note that th
 - [ ] **Parallelization**. This is a major new feature to be part of the 2.0 release. *Status:* Basic parallelization in a branch, but not integrated into the existing `PathSimulator`s.
 - [ ] **Full LAMMPS support**. Major feature of the 2.0 release. *Status:* Some functionality in a PR, although that may be significantly rewritten.
 - [ ] **More clearly defined API for engines**. Exactly what functions are needed for what purpose; make sure that these exist for all engines when possible.
-- [ ] **Remove restart from engines; simplify `iter_generate`**\*. This is overcomplicated code that needs to be cleaned up while we can do an API break. *Status:* Not started.
+- [ ] **Remove restart from engines; simplify `iter_generate`**\*. This is overcomplicated code that needs to be cleaned up while we can do an API break. *Status:* In PR.
 - [ ] **Change `Trajectory` so it doesn't inherit from `list`**\*. Originally this seemed like a cute idea, but we basically had to override every method with custom code. *Status:* Not started.
 - [ ] **Move acceptance probability into details**\*. The contributions to acceptance probability, which are strangely referred to as `bias` in the code, should not be associated with a sample. They should be in the details from each stage, with the name `acceptance_probability`.
 
